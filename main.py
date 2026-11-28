@@ -13,17 +13,20 @@ first = input("Enter first of the two words: ").lower()
 second = input("Enter second of the two words: ").lower()
 final = [first, second]
 
-for i in range(50):
-    try:
-        highest = random.choice(list(data[f"{first} {second}"]))
-    except KeyError:
+def generate(first, second):
+    for i in range(50):
         try:
-            highest = random.choice(list(fb[second]))
+            highest = random.choice(list(data[f"{first} {second}"]))
         except KeyError:
-            highest = random.choice(last_resort)
-    final.append(highest)
-    tmp = second
-    second = highest
-    first = tmp
+            try:
+                highest = random.choice(list(fb[second]))
+            except KeyError:
+                highest = random.choice(last_resort)
+        final.append(highest)
+        tmp = second
+        second = highest
+        first = tmp
 
-print(" ".join(final))
+    return " ".join(final)
+
+print(generate(first, second))
