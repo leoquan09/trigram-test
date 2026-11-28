@@ -1,0 +1,386 @@
+{
+  "<s> <s>": {
+    "once": 6,
+    "in": 5,
+    "a": 8,
+    "the": 12,
+    "at": 3,
+    "under": 2,
+    "long": 2
+  },
+  "<s> long": {
+    "ago": 2
+  },
+  "long ago": {
+    "a": 2
+  },
+  "ago a": {
+    "brave": 1,
+    "wise": 1
+  },
+  "<s> once": {
+    "upon": 6
+  },
+  "once upon": {
+    "a": 6
+  },
+  "upon a": {
+    "time": 6
+  },
+  "a time": {
+    "a": 4,
+    "the": 2
+  },
+  "time a": {
+    "brave": 1,
+    "young": 1,
+    "clever": 1,
+    "lonely": 1
+  },
+  "time the": {
+    "wise": 1,
+    "kind": 1
+  },
+  "<s> a": {
+    "brave": 3,
+    "young": 2,
+    "clever": 2,
+    "sudden": 1
+  },
+  "<s> the": {
+    "brave": 3,
+    "young": 2,
+    "clever": 2,
+    "lonely": 2,
+    "wise": 2,
+    "lost": 1
+  },
+  "a brave": {
+    "knight": 4,
+    "traveler": 2
+  },
+  "the brave": {
+    "knight": 4,
+    "traveler": 2
+  },
+  "a young": {
+    "wizard": 4,
+    "prince": 2
+  },
+  "the young": {
+    "wizard": 4,
+    "prince": 2
+  },
+  "a clever": {
+    "fox": 4,
+    "baker": 1
+  },
+  "the clever": {
+    "fox": 4,
+    "baker": 1
+  },
+  "a lonely": {
+    "dragon": 3,
+    "wolf": 1
+  },
+  "the lonely": {
+    "dragon": 3,
+    "wolf": 1
+  },
+  "a wise": {
+    "queen": 3,
+    "wizard": 1
+  },
+  "the wise": {
+    "queen": 3,
+    "wizard": 1
+  },
+  "brave knight": {
+    "walked": 2,
+    "rode": 2,
+    "found": 2,
+    "crossed": 1,
+    "opened": 1
+  },
+  "young wizard": {
+    "walked": 1,
+    "found": 2,
+    "opened": 2,
+    "cast": 2,
+    "flew": 1
+  },
+  "clever fox": {
+    "walked": 1,
+    "found": 3,
+    "opened": 2,
+    "ran": 2
+  },
+  "lonely dragon": {
+    "slept": 2,
+    "guarded": 2,
+    "flew": 2,
+    "found": 1
+  },
+  "wise queen": {
+    "ruled": 2,
+    "opened": 1,
+    "asked": 2,
+    "found": 1
+  },
+  "walked into": {
+    "the": 4
+  },
+  "rode into": {
+    "the": 2
+  },
+  "ran into": {
+    "the": 2
+  },
+  "into the": {
+    "dark": 3,
+    "green": 2,
+    "hidden": 2,
+    "mist": 1
+  },
+  "crossed the": {
+    "green": 2,
+    "hidden": 2,
+    "dark": 1
+  },
+  "flew over": {
+    "the": 3
+  },
+  "over the": {
+    "tall": 2,
+    "deep": 2,
+    "green": 1
+  },
+  "found a": {
+    "shiny": 3,
+    "secret": 3,
+    "magic": 2,
+    "silver": 2
+  },
+  "opened a": {
+    "secret": 3,
+    "heavy": 1,
+    "dusty": 1
+  },
+  "opened the": {
+    "secret": 2,
+    "ancient": 2,
+    "castle": 2
+  },
+  "guarded a": {
+    "pile": 1,
+    "secret": 1,
+    "shiny": 1
+  },
+  "cast a": {
+    "bright": 2,
+    "powerful": 1
+  },
+  "bright spell": {
+    "inside": 1,
+    "near": 1,
+    "</s>": 1
+  },
+  "powerful spell": {
+    "inside": 1,
+    "</s>": 1
+  },
+  "slept inside": {
+    "the": 2
+  },
+  "inside the": {
+    "deep": 2,
+    "tall": 2,
+    "hidden": 2,
+    "dark": 1
+  },
+  "<s> in": {
+    "the": 5
+  },
+  "in the": {
+    "dark": 3,
+    "green": 2,
+    "hidden": 2,
+    "peaceful": 2
+  },
+  "the dark": {
+    "forest": 4,
+    "tunnel": 2,
+    "cave": 2
+  },
+  "dark forest": {
+    "</s>": 3,
+    "near": 2,
+    "under": 1,
+    "and": 2
+  },
+  "the green": {
+    "valley": 4,
+    "forest": 2
+  },
+  "green valley": {
+    "</s>": 3,
+    "near": 2,
+    "at": 1
+  },
+  "the hidden": {
+    "castle": 3,
+    "river": 3,
+    "cave": 2
+  },
+  "hidden castle": {
+    "</s>": 3,
+    "on": 1,
+    "near": 1
+  },
+  "hidden river": {
+    "</s>": 3,
+    "under": 1
+  },
+  "the deep": {
+    "cave": 3,
+    "forest": 2,
+    "river": 1
+  },
+  "deep cave": {
+    "</s>": 3,
+    "at": 1
+  },
+  "the tall": {
+    "tower": 4,
+    "oak": 1
+  },
+  "tall tower": {
+    "</s>": 3,
+    "on": 1,
+    "above": 1
+  },
+  "the peaceful": {
+    "kingdom": 3,
+    "valley": 1
+  },
+  "peaceful kingdom": {
+    "</s>": 2,
+    "for": 2
+  },
+  "a shiny": {
+    "golden": 3,
+    "silver": 2
+  },
+  "shiny golden": {
+    "key": 3,
+    "crown": 2
+  },
+  "golden key": {
+    "</s>": 3,
+    "near": 1,
+    "inside": 1
+  },
+  "golden crown": {
+    "</s>": 2,
+    "inside": 1
+  },
+  "a secret": {
+    "door": 3,
+    "path": 2,
+    "tunnel": 1
+  },
+  "secret door": {
+    "</s>": 2,
+    "inside": 2,
+    "with": 1
+  },
+  "secret path": {
+    "through": 2
+  },
+  "path through": {
+    "the": 2
+  },
+  "through the": {
+    "dark": 2,
+    "green": 1
+  },
+  "a magic": {
+    "book": 2,
+    "sword": 2,
+    "lantern": 1
+  },
+  "magic book": {
+    "</s>": 2,
+    "of": 1
+  },
+  "magic sword": {
+    "</s>": 2,
+    "and": 1
+  },
+  "a silver": {
+    "coin": 2,
+    "wolf": 2
+  },
+  "silver coin": {
+    "</s>": 2,
+    "near": 1
+  },
+  "silver wolf": {
+    "</s>": 2,
+    "led": 2
+  },
+  "wolf led": {
+    "the": 2
+  },
+  "led the": {
+    "brave": 1,
+    "young": 1
+  },
+  "<s> at": {
+    "midnight": 3
+  },
+  "at midnight": {
+    "</s>": 2,
+    "the": 3
+  },
+  "midnight the": {
+    "silver": 1,
+    "lonely": 1,
+    "young": 1
+  },
+  "<s> under": {
+    "the": 2
+  },
+  "under the": {
+    "silver": 3
+  },
+  "the silver": {
+    "moon": 3,
+    "wolf": 1
+  },
+  "silver moon": {
+    "</s>": 2,
+    "the": 1
+  },
+  "moon the": {
+    "lonely": 1
+  },
+  "near the": {
+    "hidden": 3,
+    "dark": 2,
+    "tall": 1
+  },
+  "for many": {
+    "happy": 2,
+    "years": 1
+  },
+  "many happy": {
+    "years": 2
+  },
+  "happy years": {
+    "</s>": 2
+  },
+  "many years": {
+    "</s>": 1
+  }
+}

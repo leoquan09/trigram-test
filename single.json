@@ -1,0 +1,124 @@
+{
+  "once": {
+    "upon": 6,
+    "in": 1
+  },
+  "upon": {
+    "a": 6
+  },
+  "a": {
+    "brave": 4,
+    "young": 4,
+    "clever": 4,
+    "lonely": 3,
+    "kind": 2,
+    "tall": 1,
+    "shiny": 1,
+    "golden": 1,
+    "deep": 1,
+    "quiet": 1,
+    "baker": 1,
+    "talking": 1,
+    "silver": 2,
+    "small": 1,
+    "bright": 3,
+    "heavy": 1,
+    "wooden": 1,
+    "fast": 1,
+    "white": 1,
+    "ancient": 1,
+    "candlelit": 1,
+    "secret": 3,
+    "bag": 1,
+    "wise": 1,
+    "storm": 1
+  },
+  "the": {
+    "dark": 5,
+    "brave": 5,
+    "clever": 5,
+    "lonely": 4,
+    "talking": 5,
+    "hungry": 4,
+    "wise": 4,
+    "lost": 5,
+    "magic": 2,
+    "young": 2,
+    "sun": 1,
+    "deep": 3,
+    "hidden": 7,
+    "old": 3,
+    "ancient": 2,
+    "stars": 1,
+    "silver": 3,
+    "castle": 2,
+    "peaceful": 2
+  },
+  "in": {
+    "the": 8,
+    "a": 1
+  },
+  "at": {
+    "midnight": 3,
+    "night": 1
+  },
+  "knight": {
+    "walked": 1,
+    "met": 1,
+    "carried": 1,
+    "rode": 1,
+    "to": 3,
+    "and": 3,
+    "carried": 1,
+    "rode": 1
+  },
+  "wizard": {
+    "lived": 1,
+    "opened": 1,
+    "mixed": 1,
+    "flew": 2,
+    "cast": 2,
+    "kept": 1
+  },
+  "fox": {
+    "found": 1,
+    "hid": 1,
+    "unlocked": 1,
+    "ran": 2,
+    "with": 2,
+    "became": 1
+  },
+  "dragon": {
+    "slept": 1,
+    "guarded": 1,
+    "flew": 2,
+    "sang": 1,
+    "finally": 2
+  },
+  "baker": {
+    "made": 1,
+    "gave": 2
+  },
+  "wolf": {
+    "led": 1,
+    "vanished": 1,
+    "reached": 1
+  },
+  "queen": {
+    "sat": 1,
+    "asked": 1,
+    "thanked": 1,
+    "ruled": 2
+  },
+  "prince": {
+    "waited": 1,
+    "escaped": 1,
+    "opened": 1,
+    "returned": 2
+  },
+  "traveler": {
+    "walked": 1,
+    "found": 1,
+    "strength": 1
+  }
+}
